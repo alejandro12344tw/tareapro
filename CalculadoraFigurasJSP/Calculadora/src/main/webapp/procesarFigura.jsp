@@ -109,14 +109,12 @@
                     Arrays.sort(lados);
 
                     if (lados[0] == lados[1] && lados[1] == lados[2] && lados[2] == lados[3]) {
-                        // Los 4 lados son iguales -> Cuadrado
                         nombreFigura = "Cuadrado";
                         ladoCuadrado = lados[0];
                         perimetro = ladoCuadrado * 4;
                         area = Math.pow(ladoCuadrado, 2);
 
                     } else if (lados[0] == lados[1] && lados[2] == lados[3]) {
-                        // Hay dos pares de lados iguales -> Rectangulo
                         nombreFigura = "Rectángulo";
                         altura = lados[0];
                         base = lados[2];
@@ -129,7 +127,6 @@
                     }
 
                 } else {
-                    // Caso cuando se ingresan exactamente 2 valores
                     hayError = true;
                     mensajeError = "Con 2 valores no es posible identificar una figura. Ingrese 1 valor (círculo), 3 valores (triángulo) o 4 valores (cuadrado o rectángulo).";
                 }
