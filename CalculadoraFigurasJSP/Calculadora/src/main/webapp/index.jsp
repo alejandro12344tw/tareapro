@@ -15,7 +15,6 @@
             El sistema detectará automáticamente la figura y calculará sus medidas.
         </p>
 
-        <!-- Formulario que envia los 4 valores a procesarFigura.jsp por POST -->
         <form action="procesarFigura.jsp" method="post">
             <div class="grupo-campo">
                 <label for="valor1">Valor 1:</label>
@@ -42,8 +41,6 @@
                 <button type="reset" class="btn-limpiar">Limpiar</button>
             </div>
         </form>
-
-        <!-- Guia rapida para el usuario -->
         <div class="ayuda">
             <strong>¿Cómo ingresar los datos?</strong>
             <ul>
