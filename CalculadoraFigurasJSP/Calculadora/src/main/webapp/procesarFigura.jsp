@@ -15,7 +15,6 @@
         <h1>Resultado del Análisis</h1>
 
         <%
-            // Recibimos los 4 parametros del formulario
             String[] entradas = {
                 request.getParameter("valor1"),
                 request.getParameter("valor2"),
@@ -23,12 +22,10 @@
                 request.getParameter("valor4")
             };
 
-            // Lista para guardar solo los campos que el usuario lleno
             ArrayList<Double> valores = new ArrayList<Double>();
             boolean hayError = false;
             String mensajeError = "";
 
-            // Recorremos las entradas para validar y convertir a numero
             for (int i = 0; i < entradas.length; i++) {
                 if (entradas[i] != null && !entradas[i].trim().isEmpty()) {
                     try {
@@ -51,10 +48,8 @@
                 }
             }
 
-            // Formato para mostrar los resultados con 2 decimales
             DecimalFormat df = new DecimalFormat("0.00");
 
-            // Variables para guardar los resultados segun la figura
             String nombreFigura = "";
             String tipoTriangulo = "";
             double radio = 0;
@@ -66,7 +61,6 @@
             double altura = 0;
             double ladoCuadrado = 0;
 
-            // Si no hubo error al leer los numeros, identificamos la figura
             if (!hayError) {
                 int cantidad = valores.size();
 
@@ -88,11 +82,9 @@
                     double b = valores.get(1);
                     double c = valores.get(2);
 
-                    // Desigualdad triangular: la suma de dos lados debe ser mayor al tercero
                     if ((a + b > c) && (a + c > b) && (b + c > a)) {
                         nombreFigura = "Triángulo";
 
-                        // Clasificacion segun sus lados
                         if (a == b && b == c) {
                             tipoTriangulo = "Equilátero (todos los lados son iguales)";
                         } else if (a == b || a == c || b == c) {
@@ -101,7 +93,6 @@
                             tipoTriangulo = "Escaleno (todos los lados son diferentes)";
                         }
 
-                        // Calculo del area usando la formula de Heron
                         perimetro = a + b + c;
                         double s = perimetro / 2.0;
                         area = Math.sqrt(s * (s - a) * (s - b) * (s - c));
@@ -111,8 +102,6 @@
                     }
 
                 } else if (cantidad == 4) {
-                    // Pasamos los 4 valores a un arreglo y los ordenamos de menor a mayor
-                    // Asi podemos verificar facilmente si son 4 iguales o 2 pares iguales sin importar el orden
                     double[] lados = new double[4];
                     for (int i = 0; i < 4; i++) {
                         lados[i] = valores.get(i);
