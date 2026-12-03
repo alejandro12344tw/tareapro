@@ -1,0 +1,167 @@
+/* Estilos basicos para la aplicacion de figuras geometricas */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f4f7;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 520px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    border: 1px solid #d9dfe7;
+    border-radius: 6px;
+    padding: 25px 30px;
+}
+
+h1 {
+    font-size: 22px;
+    color: #1f4e79;
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.descripcion {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.grupo-campo {
+    margin-bottom: 14px;
+}
+
+.grupo-campo label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333333;
+}
+
+.grupo-campo input[type="number"] {
+    width: 100%;
+    padding: 9px 10px;
+    font-size: 14px;
+    border: 1px solid #bfc7d1;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.grupo-campo input[type="number"]:focus {
+    outline: none;
+    border-color: #2b6cb0;
+}
+
+.botones {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-enviar {
+    flex: 1;
+    background-color: #2b6cb0;
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #215387;
+}
+
+.btn-limpiar {
+    background-color: #e2e6ec;
+    color: #333333;
+    border: 1px solid #c5ccd6;
+    padding: 10px 16px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-limpiar:hover {
+    background-color: #d4dae3;
+}
+
+.ayuda {
+    margin-top: 22px;
+    padding: 12px 15px;
+    background-color: #f8fafc;
+    border-left: 3px solid #2b6cb0;
+    font-size: 13px;
+    color: #444444;
+}
+
+.ayuda ul {
+    margin: 6px 0 0 0;
+    padding-left: 18px;
+}
+
+.ayuda li {
+    margin-bottom: 4px;
+}
+
+/* Estilos para la pantalla de resultados */
+.caja-resultado {
+    background-color: #f4f9ff;
+    border: 1px solid #bdd7f2;
+    border-radius: 5px;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+.caja-resultado h2 {
+    margin-top: 0;
+    font-size: 19px;
+    color: #1f4e79;
+}
+
+.lista-datos {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0 0;
+}
+
+.lista-datos li {
+    padding: 7px 0;
+    border-bottom: 1px solid #dde8f5;
+    font-size: 15px;
+}
+
+.lista-datos li:last-child {
+    border-bottom: none;
+}
+
+.caja-error {
+    background-color: #fff3f3;
+    border: 1px solid #e6a8a8;
+    border-radius: 5px;
+    padding: 16px;
+    color: #a12626;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.enlace-volver {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background-color: #2b6cb0;
+    color: #ffffff;
+    padding: 9px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.enlace-volver:hover {
+    background-color: #215387;
+}
