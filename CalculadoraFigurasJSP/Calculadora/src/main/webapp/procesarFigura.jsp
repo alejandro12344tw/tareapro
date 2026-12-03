@@ -69,7 +69,6 @@
                     mensajeError = "Debe ingresar al menos un valor numérico para poder calcular.";
 
                 } else if (cantidad == 1) {
-                    // Con 1 solo valor se trata de un circulo (el valor es el radio)
                     nombreFigura = "Círculo";
                     radio = valores.get(0);
                     diametro = 2 * radio;
@@ -77,7 +76,6 @@
                     area = Math.PI * Math.pow(radio, 2);
 
                 } else if (cantidad == 3) {
-                    // Con 3 valores verificamos si forman un triangulo valido
                     double a = valores.get(0);
                     double b = valores.get(1);
                     double c = valores.get(2);
